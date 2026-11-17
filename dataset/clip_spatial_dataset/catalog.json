@@ -1,0 +1,768 @@
+{
+ "objects": {
+  "dog": {
+   "name": "dog",
+   "prompt": "a golden retriever dog standing, side view"
+  },
+  "poodle": {
+   "name": "poodle",
+   "prompt": "a white poodle standing, side view"
+  },
+  "wolf": {
+   "name": "wolf",
+   "prompt": "a grey wolf standing, side view"
+  },
+  "cat": {
+   "name": "cat",
+   "prompt": "an orange tabby cat sitting"
+  },
+  "black_cat": {
+   "name": "black cat",
+   "prompt": "a black cat sitting"
+  },
+  "tiger": {
+   "name": "tiger",
+   "prompt": "a tiger standing, side view"
+  },
+  "chicken": {
+   "name": "chicken",
+   "prompt": "a brown chicken standing, side view"
+  },
+  "bird": {
+   "name": "bird",
+   "prompt": "a small brown sparrow standing"
+  },
+  "horse": {
+   "name": "horse",
+   "prompt": "a brown horse standing, side view"
+  },
+  "zebra": {
+   "name": "zebra",
+   "prompt": "a zebra standing, side view"
+  },
+  "deer": {
+   "name": "deer",
+   "prompt": "a deer standing, side view"
+  },
+  "cow": {
+   "name": "cow",
+   "prompt": "a black and white holstein cow standing, side view"
+  },
+  "ox": {
+   "name": "ox",
+   "prompt": "a brown ox standing, side view"
+  },
+  "water_buffalo": {
+   "name": "water buffalo",
+   "prompt": "a water buffalo standing, side view"
+  },
+  "pig": {
+   "name": "pig",
+   "prompt": "a pink pig standing, side view"
+  },
+  "turtle": {
+   "name": "turtle",
+   "prompt": "a turtle walking, side view"
+  },
+  "snake": {
+   "name": "snake",
+   "prompt": "a coiled green snake"
+  },
+  "duck": {
+   "name": "duck",
+   "prompt": "a mallard duck standing, side view"
+  },
+  "swan": {
+   "name": "swan",
+   "prompt": "a white swan standing, side view"
+  },
+  "owl": {
+   "name": "owl",
+   "prompt": "a brown owl standing"
+  },
+  "elephant": {
+   "name": "elephant",
+   "prompt": "an african elephant standing, side view"
+  },
+  "mammoth": {
+   "name": "mammoth",
+   "prompt": "a woolly mammoth standing, side view"
+  },
+  "rhinoceros": {
+   "name": "rhinoceros",
+   "prompt": "a rhinoceros standing, side view"
+  },
+  "hippopotamus": {
+   "name": "hippopotamus",
+   "prompt": "a hippopotamus standing, side view"
+  },
+  "crocodile": {
+   "name": "crocodile",
+   "prompt": "a crocodile lying down, side view"
+  },
+  "fish": {
+   "name": "fish",
+   "prompt": "a goldfish, side view"
+  },
+  "tropical_fish": {
+   "name": "tropical fish",
+   "prompt": "a yellow tropical fish, side view"
+  },
+  "blowfish": {
+   "name": "blowfish",
+   "prompt": "a puffed-up blowfish"
+  },
+  "dolphin": {
+   "name": "dolphin",
+   "prompt": "a dolphin, side view"
+  },
+  "crab": {
+   "name": "crab",
+   "prompt": "a red crab"
+  },
+  "lobster": {
+   "name": "lobster",
+   "prompt": "a red lobster"
+  },
+  "rabbit": {
+   "name": "rabbit",
+   "prompt": "a brown rabbit sitting, side view"
+  },
+  "mouse": {
+   "name": "mouse",
+   "prompt": "a grey mouse, side view"
+  },
+  "chipmunk": {
+   "name": "chipmunk",
+   "prompt": "a chipmunk sitting"
+  },
+  "hedgehog": {
+   "name": "hedgehog",
+   "prompt": "a hedgehog, side view"
+  },
+  "butterfly": {
+   "name": "butterfly",
+   "prompt": "a monarch butterfly with open wings"
+  },
+  "car": {
+   "name": "car",
+   "prompt": "a red sedan car, side view"
+  },
+  "taxi": {
+   "name": "taxi",
+   "prompt": "a yellow taxi cab, side view"
+  },
+  "pickup_truck": {
+   "name": "pickup truck",
+   "prompt": "a pickup truck, side view"
+  },
+  "bus": {
+   "name": "bus",
+   "prompt": "a city bus, side view"
+  },
+  "minibus": {
+   "name": "minibus",
+   "prompt": "a white minibus van, side view"
+  },
+  "ambulance": {
+   "name": "ambulance",
+   "prompt": "an ambulance, side view"
+  },
+  "fire_engine": {
+   "name": "fire engine",
+   "prompt": "a red fire truck, side view"
+  },
+  "tractor": {
+   "name": "tractor",
+   "prompt": "a green farm tractor, side view"
+  },
+  "bicycle": {
+   "name": "bicycle",
+   "prompt": "a bicycle, side view"
+  },
+  "motorcycle": {
+   "name": "motorcycle",
+   "prompt": "a motorcycle, side view"
+  },
+  "motor_scooter": {
+   "name": "motor scooter",
+   "prompt": "a motor scooter, side view"
+  },
+  "airplane": {
+   "name": "airplane",
+   "prompt": "a passenger airplane, side view"
+  },
+  "small_airplane": {
+   "name": "small airplane",
+   "prompt": "a small propeller airplane, side view"
+  },
+  "helicopter": {
+   "name": "helicopter",
+   "prompt": "a helicopter, side view"
+  },
+  "rocket": {
+   "name": "rocket",
+   "prompt": "a rocket standing upright"
+  },
+  "sailboat": {
+   "name": "sailboat",
+   "prompt": "a sailboat, side view"
+  },
+  "speedboat": {
+   "name": "speedboat",
+   "prompt": "a speedboat, side view"
+  },
+  "ship": {
+   "name": "ship",
+   "prompt": "a cargo ship, side view"
+  },
+  "canoe": {
+   "name": "canoe",
+   "prompt": "a wooden canoe, side view"
+  },
+  "locomotive": {
+   "name": "locomotive",
+   "prompt": "a steam locomotive, side view"
+  },
+  "apple": {
+   "name": "apple",
+   "prompt": "a red apple"
+  },
+  "green_apple": {
+   "name": "green apple",
+   "prompt": "a green apple"
+  },
+  "pear": {
+   "name": "pear",
+   "prompt": "a pear"
+  },
+  "orange": {
+   "name": "orange",
+   "prompt": "an orange fruit"
+  },
+  "banana": {
+   "name": "banana",
+   "prompt": "a single banana"
+  },
+  "lemon": {
+   "name": "lemon",
+   "prompt": "a lemon"
+  },
+  "pineapple": {
+   "name": "pineapple",
+   "prompt": "a pineapple"
+  },
+  "grapes": {
+   "name": "grapes",
+   "prompt": "a bunch of green grapes"
+  },
+  "strawberry": {
+   "name": "strawberry",
+   "prompt": "a strawberry"
+  },
+  "cherries": {
+   "name": "cherries",
+   "prompt": "a pair of red cherries on a stem"
+  },
+  "watermelon": {
+   "name": "watermelon",
+   "prompt": "a whole watermelon"
+  },
+  "pizza": {
+   "name": "slice of pizza",
+   "prompt": "a slice of pepperoni pizza"
+  },
+  "taco": {
+   "name": "taco",
+   "prompt": "a taco"
+  },
+  "hamburger": {
+   "name": "hamburger",
+   "prompt": "a hamburger"
+  },
+  "bread": {
+   "name": "loaf of bread",
+   "prompt": "a loaf of bread"
+  },
+  "doughnut": {
+   "name": "doughnut",
+   "prompt": "a glazed doughnut"
+  },
+  "cupcake": {
+   "name": "cupcake",
+   "prompt": "a cupcake"
+  },
+  "cheese": {
+   "name": "cheese",
+   "prompt": "a wedge of cheese"
+  },
+  "carrot": {
+   "name": "carrot",
+   "prompt": "a carrot"
+  },
+  "sunflower": {
+   "name": "sunflower",
+   "prompt": "a sunflower with its stem"
+  },
+  "tulip": {
+   "name": "tulip",
+   "prompt": "a red tulip with its stem"
+  },
+  "guitar": {
+   "name": "guitar",
+   "prompt": "an acoustic guitar"
+  },
+  "violin": {
+   "name": "violin",
+   "prompt": "a violin"
+  },
+  "saxophone": {
+   "name": "saxophone",
+   "prompt": "a saxophone"
+  },
+  "drum": {
+   "name": "drum",
+   "prompt": "a snare drum"
+  },
+  "radio": {
+   "name": "radio",
+   "prompt": "a vintage radio"
+  },
+  "soccer_ball": {
+   "name": "soccer ball",
+   "prompt": "a soccer ball"
+  },
+  "volleyball": {
+   "name": "volleyball",
+   "prompt": "a volleyball"
+  },
+  "basketball": {
+   "name": "basketball",
+   "prompt": "a basketball"
+  },
+  "american_football": {
+   "name": "american football",
+   "prompt": "an american football"
+  },
+  "kite": {
+   "name": "kite",
+   "prompt": "a colorful diamond kite"
+  },
+  "sneaker": {
+   "name": "sneaker",
+   "prompt": "a white running sneaker, side view"
+  },
+  "mans_shoe": {
+   "name": "dress shoe",
+   "prompt": "a black leather dress shoe, side view"
+  },
+  "boot": {
+   "name": "boot",
+   "prompt": "a brown leather boot, side view"
+  },
+  "high_heel": {
+   "name": "high heel",
+   "prompt": "a red high heel shoe, side view"
+  },
+  "socks": {
+   "name": "socks",
+   "prompt": "a pair of wool socks"
+  },
+  "teapot": {
+   "name": "teapot",
+   "prompt": "a ceramic teapot"
+  },
+  "scissors": {
+   "name": "scissors",
+   "prompt": "a pair of scissors"
+  },
+  "light_bulb": {
+   "name": "light bulb",
+   "prompt": "a light bulb"
+  },
+  "alarm_clock": {
+   "name": "alarm clock",
+   "prompt": "a twin-bell alarm clock"
+  },
+  "key": {
+   "name": "key",
+   "prompt": "a brass key"
+  },
+  "hammer": {
+   "name": "hammer",
+   "prompt": "a hammer"
+  },
+  "wrench": {
+   "name": "wrench",
+   "prompt": "a wrench"
+  },
+  "screwdriver": {
+   "name": "screwdriver",
+   "prompt": "a screwdriver"
+  },
+  "candle": {
+   "name": "candle",
+   "prompt": "a white pillar candle"
+  },
+  "bell": {
+   "name": "bell",
+   "prompt": "a brass hand bell"
+  },
+  "bench": {
+   "name": "bench",
+   "prompt": "a wooden park bench, side view"
+  },
+  "chair": {
+   "name": "chair",
+   "prompt": "a wooden chair"
+  },
+  "stool": {
+   "name": "stool",
+   "prompt": "a wooden stool"
+  },
+  "bucket": {
+   "name": "bucket",
+   "prompt": "a metal bucket"
+  },
+  "suitcase": {
+   "name": "suitcase",
+   "prompt": "a suitcase standing upright"
+  },
+  "potted_plant": {
+   "name": "potted plant",
+   "prompt": "a potted plant"
+  },
+  "basket": {
+   "name": "basket",
+   "prompt": "a wicker basket"
+  },
+  "mailbox": {
+   "name": "mailbox",
+   "prompt": "a mailbox on a wooden post"
+  },
+  "fire_hydrant": {
+   "name": "fire hydrant",
+   "prompt": "a red fire hydrant"
+  },
+  "traffic_cone": {
+   "name": "traffic cone",
+   "prompt": "an orange traffic cone"
+  },
+  "trash_can": {
+   "name": "trash can",
+   "prompt": "a metal trash can"
+  },
+  "crate": {
+   "name": "wooden crate",
+   "prompt": "a wooden crate"
+  },
+  "barrel": {
+   "name": "barrel",
+   "prompt": "a wooden barrel"
+  },
+  "backpack": {
+   "name": "backpack",
+   "prompt": "a backpack"
+  },
+  "watering_can": {
+   "name": "watering can",
+   "prompt": "a watering can"
+  },
+  "wheelbarrow": {
+   "name": "wheelbarrow",
+   "prompt": "a wheelbarrow, side view"
+  },
+  "lantern": {
+   "name": "lantern",
+   "prompt": "an old metal lantern"
+  },
+  "toolbox": {
+   "name": "toolbox",
+   "prompt": "a red toolbox"
+  },
+  "rock": {
+   "name": "rock",
+   "prompt": "a large grey rock"
+  },
+  "tree_stump": {
+   "name": "tree stump",
+   "prompt": "a tree stump"
+  },
+  "tire": {
+   "name": "tire",
+   "prompt": "a car tire standing upright"
+  },
+  "lamp": {
+   "name": "lamp",
+   "prompt": "a table lamp"
+  },
+  "gift": {
+   "name": "gift box",
+   "prompt": "a wrapped gift box with a ribbon"
+  },
+  "cardboard_box": {
+   "name": "cardboard box",
+   "prompt": "a closed cardboard box"
+  },
+  "vase": {
+   "name": "vase",
+   "prompt": "a ceramic vase"
+  }
+ },
+ "mains": [
+  {
+   "key": "dog",
+   "ladder": [
+    "poodle",
+    "wolf",
+    "cat",
+    "chicken",
+    "teapot"
+   ]
+  },
+  {
+   "key": "cat",
+   "ladder": [
+    "black_cat",
+    "tiger",
+    "dog",
+    "bird",
+    "scissors"
+   ]
+  },
+  {
+   "key": "horse",
+   "ladder": [
+    "zebra",
+    "deer",
+    "cow",
+    "turtle",
+    "guitar"
+   ]
+  },
+  {
+   "key": "cow",
+   "ladder": [
+    "ox",
+    "water_buffalo",
+    "pig",
+    "snake",
+    "light_bulb"
+   ]
+  },
+  {
+   "key": "duck",
+   "ladder": [
+    "swan",
+    "chicken",
+    "owl",
+    "fish",
+    "alarm_clock"
+   ]
+  },
+  {
+   "key": "elephant",
+   "ladder": [
+    "mammoth",
+    "rhinoceros",
+    "hippopotamus",
+    "crocodile",
+    "key"
+   ]
+  },
+  {
+   "key": "fish",
+   "ladder": [
+    "tropical_fish",
+    "blowfish",
+    "dolphin",
+    "crab",
+    "hammer"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "ladder": [
+    "mouse",
+    "chipmunk",
+    "hedgehog",
+    "butterfly",
+    "candle"
+   ]
+  },
+  {
+   "key": "car",
+   "ladder": [
+    "taxi",
+    "pickup_truck",
+    "bus",
+    "sailboat",
+    "sunflower"
+   ]
+  },
+  {
+   "key": "bicycle",
+   "ladder": [
+    "motorcycle",
+    "motor_scooter",
+    "car",
+    "helicopter",
+    "cheese"
+   ]
+  },
+  {
+   "key": "airplane",
+   "ladder": [
+    "small_airplane",
+    "helicopter",
+    "rocket",
+    "bus",
+    "tulip"
+   ]
+  },
+  {
+   "key": "sailboat",
+   "ladder": [
+    "speedboat",
+    "ship",
+    "canoe",
+    "locomotive",
+    "sunflower"
+   ]
+  },
+  {
+   "key": "bus",
+   "ladder": [
+    "minibus",
+    "ambulance",
+    "fire_engine",
+    "bicycle",
+    "pineapple"
+   ]
+  },
+  {
+   "key": "apple",
+   "ladder": [
+    "green_apple",
+    "pear",
+    "orange",
+    "bread",
+    "wrench"
+   ]
+  },
+  {
+   "key": "banana",
+   "ladder": [
+    "lemon",
+    "pineapple",
+    "grapes",
+    "doughnut",
+    "bell"
+   ]
+  },
+  {
+   "key": "strawberry",
+   "ladder": [
+    "cherries",
+    "grapes",
+    "watermelon",
+    "cupcake",
+    "screwdriver"
+   ]
+  },
+  {
+   "key": "pizza",
+   "ladder": [
+    "taco",
+    "hamburger",
+    "bread",
+    "apple",
+    "kite"
+   ]
+  },
+  {
+   "key": "guitar",
+   "ladder": [
+    "violin",
+    "saxophone",
+    "drum",
+    "radio",
+    "carrot"
+   ]
+  },
+  {
+   "key": "soccer_ball",
+   "ladder": [
+    "volleyball",
+    "basketball",
+    "american_football",
+    "kite",
+    "tractor"
+   ]
+  },
+  {
+   "key": "sneaker",
+   "ladder": [
+    "mans_shoe",
+    "boot",
+    "high_heel",
+    "socks",
+    "lobster"
+   ]
+  }
+ ],
+ "supplementary_pool": [
+  "bench",
+  "chair",
+  "stool",
+  "bucket",
+  "suitcase",
+  "potted_plant",
+  "basket",
+  "mailbox",
+  "fire_hydrant",
+  "traffic_cone",
+  "trash_can",
+  "crate",
+  "barrel",
+  "backpack",
+  "watering_can",
+  "wheelbarrow",
+  "lantern",
+  "toolbox",
+  "rock",
+  "tree_stump",
+  "tire",
+  "lamp",
+  "gift",
+  "cardboard_box",
+  "vase"
+ ],
+ "background_prompts": [
+  "a green grass lawn",
+  "sand on a beach",
+  "fresh snow",
+  "a smooth concrete floor",
+  "light wooden floorboards",
+  "rippled desert sand",
+  "dark asphalt",
+  "fine grey gravel",
+  "a meadow of short grass",
+  "white kitchen floor tiles",
+  "dry brown dirt",
+  "large stone paving slabs",
+  "a beige carpet",
+  "terracotta floor tiles",
+  "a harvested wheat field",
+  "a red brick patio",
+  "weathered wooden decking",
+  "a polished marble floor",
+  "a cracked white salt flat",
+  "green moss on a forest floor",
+  "autumn leaves on grass",
+  "a white tabletop",
+  "a wooden table top",
+  "a grey linoleum floor",
+  "a pale stone sidewalk"
+ ]
+}

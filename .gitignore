@@ -1,0 +1,13 @@
+# Dataset images and archives (~2 GB): rebuild them with dataset/build_clip_spatial_dataset.ipynb
+dataset/*/images/
+dataset/*.zip
+
+# Office lock files and OS clutter
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,229 @@
+{
+ "num_images": 6400,
+ "num_scenes": 100,
+ "splits": {
+  "train": 5120,
+  "val": 640,
+  "test": 640
+ },
+ "split_by": "scene",
+ "seed": 0,
+ "image_size": 224,
+ "layout": {
+  "object_size": 0.21,
+  "scale_jitter": 0.08,
+  "pair_distance": [
+   1.35,
+   1.65
+  ],
+  "pair_perp_ratio": 0.3,
+  "distractor_perp_ratio": 1.0,
+  "proximity": [
+   0.15,
+   0.6,
+   1.05
+  ],
+  "proximity_names": [
+   "near",
+   "mid",
+   "far"
+  ],
+  "margin": 0.02,
+  "min_gap": 0.02,
+  "max_tries": 4000,
+  "angle_tries": 48
+ },
+ "caption_templates": {
+  "left": "{m} to the left of {s}",
+  "right": "{m} to the right of {s}",
+  "above": "{m} above {s}",
+  "below": "{m} below {s}"
+ },
+ "directions": [
+  "left",
+  "right",
+  "above",
+  "below"
+ ],
+ "t2i_model": "stabilityai/sdxl-turbo",
+ "matting_model": "birefnet-general",
+ "shadow_opacity": 0.35,
+ "candidates_per_object": 12,
+ "object_prompt": "a high quality photo of {prompt}, zoomed out, the entire object small in the center of the frame with plenty of empty white space on every side, nothing cut off, isolated on a plain white background, soft studio lighting, sharp focus, photorealistic",
+ "background_prompt": "a top-down photo looking straight down at {prompt}, the surface fills the entire frame, no horizon, no sky, no walls, evenly lit, photorealistic, empty, no people, no animals, no objects",
+ "reorder_ladders_by_clip": true,
+ "ladders": {
+  "dog": [
+   "cat",
+   "poodle",
+   "chicken",
+   "wolf",
+   "teapot"
+  ],
+  "cat": [
+   "black_cat",
+   "dog",
+   "tiger",
+   "bird",
+   "scissors"
+  ],
+  "horse": [
+   "zebra",
+   "cow",
+   "deer",
+   "turtle",
+   "guitar"
+  ],
+  "cow": [
+   "ox",
+   "pig",
+   "water_buffalo",
+   "light_bulb",
+   "snake"
+  ],
+  "duck": [
+   "swan",
+   "chicken",
+   "fish",
+   "owl",
+   "alarm_clock"
+  ],
+  "elephant": [
+   "mammoth",
+   "rhinoceros",
+   "hippopotamus",
+   "crocodile",
+   "key"
+  ],
+  "fish": [
+   "tropical_fish",
+   "crab",
+   "blowfish",
+   "dolphin",
+   "hammer"
+  ],
+  "rabbit": [
+   "mouse",
+   "chipmunk",
+   "hedgehog",
+   "butterfly",
+   "candle"
+  ],
+  "car": [
+   "taxi",
+   "pickup_truck",
+   "sailboat",
+   "bus",
+   "sunflower"
+  ],
+  "bicycle": [
+   "motor_scooter",
+   "motorcycle",
+   "car",
+   "helicopter",
+   "cheese"
+  ],
+  "airplane": [
+   "small_airplane",
+   "helicopter",
+   "bus",
+   "rocket",
+   "tulip"
+  ],
+  "sailboat": [
+   "canoe",
+   "speedboat",
+   "locomotive",
+   "ship",
+   "sunflower"
+  ],
+  "bus": [
+   "minibus",
+   "fire_engine",
+   "ambulance",
+   "pineapple",
+   "bicycle"
+  ],
+  "apple": [
+   "green_apple",
+   "pear",
+   "orange",
+   "bread",
+   "wrench"
+  ],
+  "banana": [
+   "pineapple",
+   "lemon",
+   "grapes",
+   "doughnut",
+   "bell"
+  ],
+  "strawberry": [
+   "cherries",
+   "cupcake",
+   "grapes",
+   "screwdriver",
+   "watermelon"
+  ],
+  "pizza": [
+   "hamburger",
+   "bread",
+   "apple",
+   "taco",
+   "kite"
+  ],
+  "guitar": [
+   "violin",
+   "saxophone",
+   "drum",
+   "radio",
+   "carrot"
+  ],
+  "soccer_ball": [
+   "american_football",
+   "basketball",
+   "volleyball",
+   "tractor",
+   "kite"
+  ],
+  "sneaker": [
+   "boot",
+   "high_heel",
+   "mans_shoe",
+   "socks",
+   "lobster"
+  ]
+ },
+ "flagged_objects_used": [
+  "cat",
+  "tiger",
+  "snake",
+  "owl",
+  "crocodile",
+  "fish",
+  "blowfish",
+  "mouse",
+  "hedgehog",
+  "butterfly",
+  "motorcycle",
+  "airplane",
+  "small_airplane",
+  "helicopter",
+  "locomotive",
+  "pineapple",
+  "grapes",
+  "pizza",
+  "sunflower",
+  "tulip",
+  "guitar",
+  "violin",
+  "saxophone",
+  "potted_plant",
+  "basket",
+  "barrel",
+  "backpack",
+  "rock",
+  "tree_stump"
+ ],
+ "build_seconds": 132.4
+}

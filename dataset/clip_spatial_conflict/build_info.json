@@ -1,0 +1,36 @@
+{
+ "num_images": 2400,
+ "splits": {
+  "train": 1920,
+  "val": 240,
+  "test": 240
+ },
+ "seed": 0,
+ "image_size": 224,
+ "layout": {
+  "object_size": 0.21,
+  "scale_jitter": 0.08,
+  "pair_distance": [
+   1.35,
+   1.65
+  ],
+  "pair_perp_ratio": 0.3,
+  "distractor_perp_ratio": 1.0,
+  "proximity": [
+   0.15,
+   0.6,
+   1.05
+  ],
+  "proximity_names": [
+   "near",
+   "mid",
+   "far"
+  ],
+  "margin": 0.02,
+  "min_gap": 0.02,
+  "max_tries": 4000,
+  "angle_tries": 48
+ },
+ "design": "distractor = main object mirrored through the supplementary object's centre",
+ "shadow_opacity": 0.35
+}
